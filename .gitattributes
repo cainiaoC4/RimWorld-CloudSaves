@@ -1,0 +1,2 @@
+*.gz -text -delta binary
+*.json text eol=lf
